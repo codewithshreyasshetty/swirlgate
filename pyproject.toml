@@ -21,7 +21,7 @@ web = [
 ]
 # Hosts on Python 3.14 cannot build the Debian-pinned pydantic: tests there use current releases.
 web-latest = ["fastapi", "uvicorn", "jinja2", "python-multipart"]
-dev = ["pytest==8.3.5", "pytest-xdist==3.8.0", "httpx==0.28.1"]
+dev = ["pytest==9.0.3", "pytest-xdist==3.8.0", "httpx==0.28.1"]
 
 [project.scripts]
 swirlgate = "swirlgate.cli:main"
