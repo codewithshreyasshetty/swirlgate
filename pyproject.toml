@@ -17,7 +17,7 @@ web = [
     "pydantic==2.10.6",
     "uvicorn==0.32.0",
     "jinja2==3.1.6",
-    "python-multipart==0.0.20",
+    "python-multipart==0.0.31",
 ]
 # Hosts on Python 3.14 cannot build the Debian-pinned pydantic: tests there use current releases.
 web-latest = ["fastapi", "uvicorn", "jinja2", "python-multipart"]
